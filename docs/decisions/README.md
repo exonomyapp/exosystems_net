@@ -10,6 +10,7 @@ between them are the way they are.
 |--------|--------|------|------|
 | No. | Record | Status | Date | Deps |
 |-----|--------|--------|------|------|
+| 48 | [Brand the forwarded copy of support mail](brand-forwarded-support-mail.md) | Accepted | 2026-12-22 |  |
 | 47 | [Sign-in page UI anatomy](signin-page-ui-anatomy.md) | Proposed |  |  |
 | 46 | [Adapt the home page to the signed-in identity](adapt-the-home-page-to-the-signed-in-identity.md) | Proposed | 2026-10-26 | R7, R11, R27, R33 |
 | 45 | [Install the Conscierge plugin and become node-aware](install-the-conscierge-plugin-and-become-node-aware.md) | Proposed | 2026-10-26 | R11, R38, R41 |
